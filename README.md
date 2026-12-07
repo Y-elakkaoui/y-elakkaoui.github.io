@@ -1,6 +1,6 @@
 # Younesse El Akkaoui – IT-Portfolio
 
-Quellcode meines persönlichen Portfolios zur Bewerbung um eine **Ausbildung zum Fachinformatiker für Systemintegration** in Deutschland.
+Quellcode meines persönlichen Portfolios: **IT-Support, Systemadministration und IT-Sicherheit**, mit Labs, Nachweisen und IT-Hilfe bei Störungen.
 
 **Live:** [y-elakkaoui.github.io](https://y-elakkaoui.github.io)
 
