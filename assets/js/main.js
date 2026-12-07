@@ -6,12 +6,12 @@
 
 const META = {
     de: {
-        title: "Younesse El Akkaoui | Bewerber Ausbildung Fachinformatiker Systemintegration",
-        description: "Portfolio von Younesse El Akkaoui, Bewerber für eine Ausbildung zum Fachinformatiker für Systemintegration: IT-Support, Netzwerktechnik, Labs und Nachweise."
+        title: "Younesse El Akkaoui | IT-Support · Systemadministration · IT-Sicherheit",
+        description: "Portfolio von Younesse El Akkaoui, IT-Support, Systemadministration und IT-Sicherheit: Service Desk, Netzwerktechnik, Labs, Nachweise und IT-Hilfe bei Störungen."
     },
     en: {
-        title: "Younesse El Akkaoui | Applicant, IT Specialist for System Integration (Ausbildung)",
-        description: "Portfolio of Younesse El Akkaoui, applying for German vocational training as an IT Specialist for System Integration: IT support, networking, labs and credentials."
+        title: "Younesse El Akkaoui | IT Support · System Administration · IT Security",
+        description: "Portfolio of Younesse El Akkaoui, IT support, system administration and IT security: service desk, networking, labs, credentials and help with IT problems."
     }
 };
 
