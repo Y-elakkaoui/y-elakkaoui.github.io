@@ -7,11 +7,11 @@
 const META = {
     de: {
         title: "Younesse El Akkaoui | IT-Support · Systemadministration · IT-Sicherheit",
-        description: "Portfolio von Younesse El Akkaoui, IT-Support, Systemadministration und IT-Sicherheit: Service Desk, Netzwerktechnik, Labs, Nachweise und IT-Hilfe bei Störungen."
+        description: "Portfolio von Younesse El Akkaoui, IT-Support, Systemadministration und IT-Sicherheit: Service Desk, Netzwerktechnik, Labs, Nachweise und IT-Hilfe bei Hardware- und Software-Problemen."
     },
     en: {
         title: "Younesse El Akkaoui | IT Support · System Administration · IT Security",
-        description: "Portfolio of Younesse El Akkaoui, IT support, system administration and IT security: service desk, networking, labs, credentials and help with IT problems."
+        description: "Portfolio of Younesse El Akkaoui, IT support, system administration and IT security: service desk, networking, labs, credentials and help with hardware and software problems."
     }
 };
 
