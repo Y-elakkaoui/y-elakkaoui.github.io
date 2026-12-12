@@ -4,17 +4,6 @@
    Deutscher Text steht im HTML, die Übersetzung in data-en.
    Beim Laden wird der deutsche Text gemerkt, damit er nicht doppelt gepflegt wird. */
 
-const META = {
-    de: {
-        title: "Younesse El Akkaoui | IT-Support · Systemadministration · IT-Sicherheit",
-        description: "Portfolio von Younesse El Akkaoui, IT-Support, Systemadministration und IT-Sicherheit: Service Desk, Netzwerktechnik, Labs, Nachweise und IT-Hilfe bei Hardware- und Software-Problemen."
-    },
-    en: {
-        title: "Younesse El Akkaoui | IT Support · System Administration · IT Security",
-        description: "Portfolio of Younesse El Akkaoui, IT support, system administration and IT security: service desk, networking, labs, credentials and help with hardware and software problems."
-    }
-};
-
 const translatable = [...document.querySelectorAll("[data-en]")];
 translatable.forEach(el => { el.dataset.de = el.textContent; });
 
@@ -23,6 +12,9 @@ labelled.forEach(el => { el.dataset.deLabel = el.getAttribute("aria-label"); });
 
 const altTexts = [...document.querySelectorAll("[data-en-alt]")];
 altTexts.forEach(el => { el.dataset.deAlt = el.getAttribute("alt"); });
+
+const description = document.querySelector('meta[name="description"]');
+description.dataset.deContent = description.content;
 
 const langButtons = document.querySelectorAll("[data-lang]");
 let currentLang = "de";
@@ -38,8 +30,7 @@ function readStoredLang() {
 function setLanguage(lang, remember) {
     currentLang = lang;
     document.documentElement.lang = lang;
-    document.title = META[lang].title;
-    document.querySelector('meta[name="description"]').setAttribute("content", META[lang].description);
+    description.content = lang === "en" ? description.dataset.enContent : description.dataset.deContent;
 
     translatable.forEach(el => { el.textContent = lang === "en" ? el.dataset.en : el.dataset.de; });
     labelled.forEach(el => { el.setAttribute("aria-label", lang === "en" ? el.dataset.enLabel : el.dataset.deLabel); });
@@ -77,24 +68,12 @@ document.addEventListener("keydown", event => {
     }
 });
 
-/* ---------- Aktiver Abschnitt in der Navigation ---------- */
+/* ---------- Alte Sprungmarken (/#projects) auf die neuen Seiten leiten ---------- */
 
-if ("IntersectionObserver" in window) {
-    const links = [...navLinks.querySelectorAll("a")];
-    const spy = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-            if (!entry.isIntersecting) return;
-            links.forEach(a => {
-                if (a.getAttribute("href") === "#" + entry.target.id) a.setAttribute("aria-current", "true");
-                else a.removeAttribute("aria-current");
-            });
-        });
-    }, { rootMargin: "-45% 0px -50% 0px" });
-    links.forEach(a => {
-        const target = document.querySelector(a.getAttribute("href"));
-        if (target) spy.observe(target);
-    });
-}
+const oldAnchors = { about: "about", experience: "experience", projects: "projects", skills: "skills",
+    education: "credentials", languages: "credentials", "it-help": "it-help", contact: "contact" };
+const oldTarget = oldAnchors[location.hash.slice(1)];
+if (oldTarget && document.getElementById("home")) location.replace(oldTarget + ".html");
 
 /* ---------- Einblenden: nur was beim Laden noch unter dem Bildschirm liegt ---------- */
 
@@ -122,7 +101,7 @@ if (!reducedMotion && "IntersectionObserver" in window) {
 
 const copyButton = document.getElementById("copy-mail");
 
-copyButton.addEventListener("click", async () => {
+if (copyButton) copyButton.addEventListener("click", async () => {
     let ok = false;
     try {
         await navigator.clipboard.writeText(copyButton.dataset.copy);

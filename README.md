@@ -9,7 +9,8 @@ Quellcode meines persönlichen Portfolios: **IT-Support, Systemadministration un
 Statische Website für GitHub Pages, ohne Build-Schritt und ohne Frameworks.
 
 ```text
-index.html            Inhalte auf Deutsch, Übersetzungen in data-en
+index.html            Startseite (Inhalte auf Deutsch, Übersetzungen in data-en)
+*.html                je eine Seite pro Menüpunkt, Kopf und Menü sind in jeder Datei gleich
 404.html              Fehlerseite
 assets/css/style.css  Design
 assets/js/main.js     Sprachumschalter, Terminal, mobiles Menü
