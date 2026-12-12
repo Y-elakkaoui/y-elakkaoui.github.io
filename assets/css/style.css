@@ -506,6 +506,30 @@ section:nth-of-type(even):not(.hero) { background: var(--bg-alt); border-block: 
     line-height: 1.5;
 }
 
+/* ---------- IT-Hilfe ---------- */
+
+.skill .year { margin-bottom: 6px; }
+
+.skill .year + h3 + p { margin-bottom: 0; }
+
+.help-note { margin-top: 18px; color: var(--muted); font-size: 14.5px; }
+
+.cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 40px;
+    padding: 28px 32px;
+    background: var(--accent-soft);
+    border-radius: 14px;
+}
+
+.cta h2 { font-size: 22px; margin-bottom: 4px; }
+
+.cta p { color: var(--soft); font-size: 15px; }
+
 /* ---------- Werdegang & Nachweise ---------- */
 
 .education { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
