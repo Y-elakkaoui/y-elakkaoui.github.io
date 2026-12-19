@@ -73,7 +73,7 @@
     <div class="section-title">
         <h1 data-en="Projects">Projekte</h1>
     </div>
-    <p class="section-intro" data-en="Six labs I built in isolated virtual environments and documented on GitHub. I also show what did not work yet, because in day-to-day IT what counts is checking the result.">Sechs Labs, die ich in isolierten virtuellen Umgebungen aufgebaut und auf GitHub dokumentiert habe. Ich zeige auch, was noch nicht funktioniert hat, denn im IT-Alltag zählt das geprüfte Ergebnis.</p>
+    <p class="section-intro" data-en="Six labs I built in isolated virtual environments, plus a help-desk runbook, all documented on GitHub. I also show what did not work yet, because in day-to-day IT what counts is checking the result.">Sechs Labs, die ich in isolierten virtuellen Umgebungen aufgebaut habe, dazu ein Help-Desk-Runbook, alles auf GitHub dokumentiert. Ich zeige auch, was noch nicht funktioniert hat, denn im IT-Alltag zählt das geprüfte Ergebnis.</p>
 
     <div class="projects">
 
@@ -245,6 +245,35 @@
                     <li>Checkmk</li><li>restic</li><li>Linux</li><li>Samba</li><li>Docker</li>
                 </ul>
                 <a class="text-link" href="https://github.com/Y-elakkaoui/it-betrieb-monitoring-backup" target="_blank" rel="noopener noreferrer" data-en="Documentation on GitHub ↗">Dokumentation auf GitHub ↗</a>
+            </div>
+        </article>
+
+        <article class="project" data-reveal>
+            <div class="project-media">
+                <img src="assets/img/helpdesk-runbook.svg" width="1100" height="420" loading="lazy" alt="Schema: zehn Support-Störungen von Drucker bis Hardware, daneben die Ausgabe des Netzwerk-Skripts mit fünf bestandenen Prüfungen" data-en-alt="Diagram: ten support problems from printer to hardware, next to the output of the network script with five passed checks">
+            </div>
+            <div class="project-body">
+                <div class="project-label">RUNBOOK · <span data-en="HELP DESK">HELP DESK</span></div>
+                <h3 data-en="Help-desk runbook: 10 common problems">Help-Desk-Runbook: 10 häufige Störungen</h3>
+                <p data-en="Short guides for everyday support cases, each with questions to ask first, steps, a small PowerShell script and a rule for when to escalate.">Kurze Anleitungen für den Support-Alltag, jeweils mit Fragen zu Beginn, Schritten, einem kleinen PowerShell-Skript und einer Regel, wann eskaliert wird.</p>
+                <dl class="project-points">
+                    <div>
+                        <dt data-en="Built">Umgesetzt</dt>
+                        <dd data-en="Printer, network, locked account, password reset, slow PC, full disk, Outlook and Microsoft 365, network share, Windows Update and hardware. Scripts that change something have a -WhatIf mode. Identity check comes first for accounts and passwords, plus a ticket template. Written with AI assistance (Claude).">Drucker, Netzwerk, gesperrtes Konto, Passwort zurücksetzen, langsamer PC, volle Festplatte, Outlook und Microsoft 365, Netzlaufwerk, Windows-Update und Hardware. Skripte, die etwas ändern, haben einen -WhatIf-Modus. Bei Konto und Passwort steht die Identitätsprüfung am Anfang, dazu eine Ticket-Vorlage. Geschrieben mit KI-Unterstützung (Claude).</dd>
+                    </div>
+                    <div class="result">
+                        <dt data-en="Verified">Geprüft</dt>
+                        <dd data-en="35 automated checks passed, also on GitHub Actions: syntax, documentation and five read-only scripts that run on a real Windows PC.">35 automatisierte Prüfungen bestanden, auch auf GitHub Actions: Syntax, Dokumentation und fünf lesende Skripte, die auf einem echten Windows-PC laufen.</dd>
+                    </div>
+                    <div class="open">
+                        <dt data-en="Open">Offen</dt>
+                        <dd data-en="The account and password scripts still have to be run in the Active Directory from lab 05. The printer and Windows Update scripts have not been run on a real fault yet.">Die Skripte für Konto und Passwort müssen noch im Active Directory aus Lab 05 laufen. Die Skripte für Drucker und Windows-Update sind noch nicht an einem echten Fehler ausgeführt worden.</dd>
+                    </div>
+                </dl>
+                <ul class="tags">
+                    <li>PowerShell</li><li>Windows</li><li>Active Directory</li><li>Microsoft 365</li><li>Troubleshooting</li>
+                </ul>
+                <a class="text-link" href="https://github.com/Y-elakkaoui/helpdesk-runbook" target="_blank" rel="noopener noreferrer" data-en="Documentation on GitHub ↗">Dokumentation auf GitHub ↗</a>
             </div>
         </article>
 

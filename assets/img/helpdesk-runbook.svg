@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1100" height="420" fill="#03060a"/>
+  <text x="550" y="44" fill="#8fa3b8" font-size="22" text-anchor="middle">10 Störungen · je ein Ablauf und ein Skript · automatisch getestet</text>
+  <rect x="40" y="75" width="500" height="310" rx="14" fill="#0b1220" stroke="#22d3ee" stroke-width="2"/>
+  <g fill="#e6edf3" font-size="19">
+    <text x="65" y="118"><tspan fill="#22d3ee" font-weight="700">01</tspan>  Drucker druckt nicht</text>
+    <text x="65" y="156"><tspan fill="#22d3ee" font-weight="700">02</tspan>  Kein Netz, kein Internet</text>
+    <text x="65" y="194"><tspan fill="#22d3ee" font-weight="700">03</tspan>  Konto gesperrt</text>
+    <text x="65" y="232"><tspan fill="#22d3ee" font-weight="700">04</tspan>  Passwort zurücksetzen</text>
+    <text x="65" y="270"><tspan fill="#22d3ee" font-weight="700">05</tspan>  PC ist langsam</text>
+    <text x="65" y="308"><tspan fill="#22d3ee" font-weight="700">06</tspan>  Festplatte voll</text>
+    <text x="65" y="346"><tspan fill="#22d3ee" font-weight="700">07</tspan>  Outlook, Microsoft 365</text>
+    <text x="320" y="118"><tspan fill="#22d3ee" font-weight="700">08</tspan>  Netzlaufwerk</text>
+    <text x="320" y="156"><tspan fill="#22d3ee" font-weight="700">09</tspan>  Windows-Update</text>
+    <text x="320" y="194"><tspan fill="#22d3ee" font-weight="700">10</tspan>  Hardware</text>
+  </g>
+  <rect x="565" y="75" width="495" height="310" rx="14" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="17">
+    <text x="590" y="112" fill="#8fa3b8">PS&gt; .\scripts\Test-Network.ps1</text>
+    <text x="590" y="158" fill="#8fa3b8">Prüfung</text><text x="940" y="158" fill="#8fa3b8">Ergebnis</text>
+    <line x1="590" y1="170" x2="1035" y2="170" stroke="#334155"/>
+    <g fill="#e6edf3">
+      <text x="590" y="203">Aktiver Adapter mit Gateway</text><text x="940" y="203" fill="#4ade80">OK</text>
+      <text x="590" y="233">IP-Adresse</text><text x="940" y="233" fill="#4ade80">OK</text>
+      <text x="590" y="263">Gateway erreichbar</text><text x="940" y="263" fill="#4ade80">OK</text>
+      <text x="590" y="293">DNS löst Namen auf</text><text x="940" y="293" fill="#4ade80">OK</text>
+      <text x="590" y="323">Internet (Port 443)</text><text x="940" y="323" fill="#4ade80">OK</text>
+    </g>
+    <text x="590" y="365" fill="#8fa3b8">35 von 35 Prüfungen bestanden</text>
+  </g>
+</svg>
